@@ -1,0 +1,12 @@
+.titulo{
+    color: rgb(255, 0, 0);
+    font-size: 50px;
+    max-width: 500px;
+    margin-left: 500px;
+}
+.nome{
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    max-width: 500px;
+    margin-left: 500px;
+}
